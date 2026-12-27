@@ -1,5 +1,4 @@
 <img src="https://github.com/user-attachments/assets/b2898d17-8aff-4cb0-be35-c2926bc6677b" alt="ASCII portrait of Himanshu" width="380" align="left">
-
 <h1 align="center">Hi 👋, I'm Himanshu Kumar</h1>
 <h3 align="center">Btech CSE & AI Student</h3>
 
