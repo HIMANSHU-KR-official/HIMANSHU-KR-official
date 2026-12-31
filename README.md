@@ -1,12 +1,12 @@
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/b2898d17-8aff-4cb0-be35-c2926bc6677b">
 <img  alt="ascii-portrait-light" src="https://github.com/user-attachments/assets/243bfe64-2612-4638-84fb-044294f7d919"  alt="ASCII portrait of Himanshu" width="100%">
 </picture>
 </td>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 
 <h3 align="center">Hi 👋, I'm Himanshu Kumar</h3>
 <h4 align="center">B.Tech CSE & AI Student</h4>
